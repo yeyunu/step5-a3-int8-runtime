@@ -29,6 +29,7 @@
 |---|---|
 | 主机架构 / Python | x86_64 / 3.12.13 |
 | CANN | 9.3.0，包括该版本配套 A3 算子包 |
+| cann_ops_transformer | 1.0.0，来自配套 CANN 环境；GBSA 直接依赖其 Python 接口 |
 | torch / torch-npu | 2.10.0+cpu / 2.10.0.post7 |
 | triton-ascend | 3.6.0.post2 |
 | transformers / tokenizers | 5.19.0 / 0.23.3 |
@@ -38,6 +39,8 @@
 | vLLM-Ascend 包版本 | 0.19.1rc2.dev4004+g07fb73958，旧包元数据，不能代替源码身份 |
 
 镜像还需具备这两个源码目录声明的运行依赖、编译工具链、CMake/Ninja、pybind11、setuptools-scm、setuptools-rust 等。构建依赖见各自 `pyproject.toml`。**不要直接无约束安装 vLLM 的全部依赖**：其构建配置声明的 torch 与本次实际 torch 2.10 配套不同；下面使用 `--no-deps --no-build-isolation` 保留你已准备的匹配环境。
+
+2026-12-02 单机实编译发现并补回了初版导出遗漏的 9 个受 Git 管理的构建输入，其中包括 `requirements/build/` 和 abseil/protobuf 的两份 CMake 补丁。请先 `git pull --ff-only`，不要使用初版 `3c0f73d5` 作为新环境构建包。构建入口现在会检查 `cann_ops_transformer` 及关键构建工具。
 
 两台主机先运行：
 
@@ -122,6 +125,16 @@ docker exec step5-a3-migrate-worker bash /work/deploy/env.sh worker \
 容器名来自 `CONTAINER_PREFIX`，示例使用默认值。脚本只新建容器，若同名已存在会退出。源码从 `/work/sources/` editable 安装，编译自定义扩展；镜像必须提供配套的编译环境和 CANN 算子。catlass 按源码 `.gitmodules` 的固定 commit 获取；其他第三方构建依赖可能也需要联网或提前准备。
 
 构建脚本会确认 vLLM 与 vLLM-Ascend 实际导入本仓库源码，不是镜像里另一份安装。若 `SOC_VERSION` 自动检测失败，用该机真实型号设置，不盲抄另一台的子型号。**此源码重建流程尚未在新镜像执行过**，首次构建如报缺依赖，应记录错误并补齐该镜像；不要绕过后直接跑 GPQA。
+
+构建成功后，两台分别运行下面的运行环境检查（工作节点把两处 `head` 改为 `worker`）：
+
+```bash
+docker exec step5-a3-migrate-head bash /work/deploy/env.sh head \
+  python /work/deploy/preflight.py --stage runtime --model /model \
+  --output /work/results/runtime-preflight-01.json
+```
+
+它检查实际导入位置、自定义扩展能否加载、GBSA Python 接口，以及模型主索引引用的所有分片头、索引对应关系和数据边界。此 revision 的目录共有 28 个 safetensors 文件，主索引实际引用其中 26 个，不能把两者混为同一数量。它不执行推理、不做完整权重数据哈希，也不能证明设备算子或跨机通信正常。
 
 ## 5. 先测跨机通信，不加载模型
 

@@ -14516,7 +14516,16 @@
     "sources/vllm-ascend/vllm_ascend/xlite/utils.py": "3b61333fb02a28110332a0349090fd70392dec09bf314513af8b3607858e2de2",
     "sources/vllm-ascend/vllm_ascend/xlite/xlite.py": "2941999d4002e1e7cf08c434e66bdce04368b3dc6f92ff84c82c8a9a08387445",
     "sources/vllm-ascend/vllm_ascend/xlite/xlite_model_runner.py": "29253fb795eed7fd255577a758763a4efa66d0552e8d76a52661673d114ffcc0",
-    "sources/vllm-ascend/vllm_ascend/xlite/xlite_worker.py": "d42c49c0141e6eed617e144d110b34e934903981bde737208c583b4828e22119"
+    "sources/vllm-ascend/vllm_ascend/xlite/xlite_worker.py": "d42c49c0141e6eed617e144d110b34e934903981bde737208c583b4828e22119",
+    "sources/vllm/requirements/build/cpu.txt": "301fcb9f2fa8088765b7a6cfbac4643280ef51658ced794e991bec62ba490d47",
+    "sources/vllm/requirements/build/cuda.txt": "2b2d207d44b03d409a6c09eee0df5bc01782d93ccf1f48deb9af361cef6d9aa1",
+    "sources/vllm/requirements/build/hybrid-test-deps.in": "261cffb2886ac90b5ae9af911e77fb8d4b60820431023144b3a14a0daf3f4614",
+    "sources/vllm/requirements/build/hybrid-test-deps.txt": "24e88e484e0858390190edead87bf6ee0c4d965fde89732d2793a2c775f4a2c7",
+    "sources/vllm/requirements/build/rock.txt": "65f9f0c7d0f2d3e9932758ac44a10d3c41cbfc49d2c0379a9a0cbb4a61cde9f6",
+    "sources/vllm/requirements/build/rust.txt": "13f3337fbcb7f713b0874a9b148d1ef65fa38c496cce1ffa013f1f94a0ee8e71",
+    "sources/vllm/requirements/build/tpu.txt": "156532a934bfb17bf6f0ce835476efb5a1b5acf1fc145fc76e0a4e4c11922d12",
+    "sources/vllm-ascend/csrc/cmake/third_party/build/modules/patch/protobuf-hide_absl_symbols.patch": "ff1419dfcb83e9c9478f63e2ece972c0362b8ecda34535b8d2628cdaac81be92",
+    "sources/vllm-ascend/csrc/cmake/third_party/build/modules/patch/protobuf_25.1_change_version.patch": "210033396c1a3551f4e24dd5d49b5b4588c53b450ab05fef27d31ae389d94c4f"
   },
   "excluded": [
     {

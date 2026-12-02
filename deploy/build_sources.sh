@@ -2,15 +2,10 @@
 # Run inside your OWN prepared container, through deploy/env.sh.
 set -euo pipefail
 python /work/deploy/verify_sources.py
-python - <<'PY'
-from importlib.metadata import version
-expected = {'torch':'2.10.0+cpu', 'torch-npu':'2.10.0.post7',
-            'triton-ascend':'3.6.0.post2', 'transformers':'5.19.0', 'ray':'2.48.0'}
-for name, value in expected.items():
-    actual = version(name)
-    assert actual == value, f'{name}: expected {value}, got {actual}'
-print('Key dependency versions match the recorded runtime.')
-PY
+mkdir -p /work/results/build-checks
+check_id=$(date -u +%Y%m%dT%H%M%S)-$$
+python /work/deploy/preflight.py --stage build \
+  --output "/work/results/build-checks/$check_id.json"
 # These versions describe the captured runtime. HEAD metadata in the original
 # containers is stale and must not determine the source-snapshot package version.
 cd /work/sources/vllm
