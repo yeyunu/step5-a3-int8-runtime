@@ -1,0 +1,32 @@
+[
+  {
+    "case": "near-128k",
+    "status": "PASS",
+    "elapsed": 211.22217308706604,
+    "usage": {
+      "prompt_tokens": 119035,
+      "total_tokens": 119051,
+      "completion_tokens": 16,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "final_content_empty": true,
+    "scope": "Random weights, forced 16-token generation; no answer-quality claim"
+  },
+  {
+    "case": "decode-512",
+    "status": "PASS",
+    "elapsed": 3.7475968529470265,
+    "usage": {
+      "prompt_tokens": 29,
+      "total_tokens": 541,
+      "completion_tokens": 512,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "final_content_empty": true,
+    "scope": "Random weights, forced 512-token generation; no answer-quality claim"
+  }
+]

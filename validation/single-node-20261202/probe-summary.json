@@ -1,0 +1,77 @@
+[
+  {
+    "case": "short",
+    "status": "PASS",
+    "elapsed": 50.140034277923405,
+    "usage": {
+      "prompt_tokens": 29,
+      "total_tokens": 45,
+      "completion_tokens": 16,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "final_content_empty": true,
+    "scope": "Random weights, forced 16-token generation; no answer-quality claim"
+  },
+  {
+    "case": "long-history",
+    "status": "PASS",
+    "elapsed": 1.691401346004568,
+    "usage": {
+      "prompt_tokens": 6052,
+      "total_tokens": 6068,
+      "completion_tokens": 16,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "final_content_empty": true,
+    "scope": "Random weights, forced 16-token generation; no answer-quality claim"
+  },
+  {
+    "case": "cross-region-chunk",
+    "status": "PASS",
+    "elapsed": 21.07567128096707,
+    "usage": {
+      "prompt_tokens": 35035,
+      "total_tokens": 35051,
+      "completion_tokens": 16,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "final_content_empty": true,
+    "scope": "Random weights, forced 16-token generation; no answer-quality claim"
+  },
+  {
+    "case": "mixed-short",
+    "status": "PASS",
+    "elapsed": 4.548411462921649,
+    "usage": {
+      "prompt_tokens": 34,
+      "total_tokens": 50,
+      "completion_tokens": 16,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "final_content_empty": true,
+    "scope": "Random weights, forced 16-token generation; no answer-quality claim"
+  },
+  {
+    "case": "mixed-long",
+    "status": "PASS",
+    "elapsed": 4.590260777040385,
+    "usage": {
+      "prompt_tokens": 6055,
+      "total_tokens": 6071,
+      "completion_tokens": 16,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "final_content_empty": true,
+    "scope": "Random weights, forced 16-token generation; no answer-quality claim"
+  }
+]

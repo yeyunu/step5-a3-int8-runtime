@@ -1,0 +1,18 @@
+{
+  "stage": "runtime",
+  "python": "3.12.13 (main, Nov 13 2026, 04:28:41) [GCC 11.4.0]",
+  "status": "PASS",
+  "checks": {
+    "packages": {
+      "torch": "2.10.0+cpu",
+      "torch-npu": "2.10.0.post7",
+      "triton-ascend": "3.6.0.post2",
+      "transformers": "5.19.0",
+      "ray": "2.48.0",
+      "cann-ops-transformer": "1.0.0"
+    },
+    "vllm": "/work/sources/vllm/vllm/__init__.py",
+    "vllm_ascend": "/work/sources/vllm-ascend/vllm_ascend/__init__.py",
+    "gbsa_api": "imported, device execution still required"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "scope": "198-prompt integration test, four-layer RANDOM weights, 16-token cap",
+  "quality_evaluation": false,
+  "comparison_to_184_target": "INVALID",
+  "status": "PASS",
+  "cli_exit_code": 0,
+  "audited_questions": 198,
+  "missing_ids": [],
+  "duplicate_ids": [],
+  "failure_records": [],
+  "empty_final_content": 198,
+  "length_truncations": 198,
+  "generated_tokens": 3168
+}
