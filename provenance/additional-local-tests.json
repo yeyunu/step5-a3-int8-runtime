@@ -1,0 +1,4 @@
+{
+  "sources/vllm-ascend/tests/ut/models/test_step5_eager_region_bound.py": "1177a871c639c15977b0d56f80da8219db76b06ce81c67f20ff4d18dddac49d4",
+  "sources/vllm-ascend/tests/ut/models/test_step5_pp_cache_planes.py": "c0fbb924744b612a0ccd08c4f15f6ab970bcf8aec1bd368db2299820bfbc261b"
+}

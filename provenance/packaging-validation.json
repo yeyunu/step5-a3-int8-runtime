@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-02",
+  "checks": {
+    "source_manifest_files": 14516,
+    "shell_syntax_files": 10,
+    "eager_bound_cpu_tests": 6,
+    "cache_planes_cpu_tests": 4,
+    "api_transport_cpu_tests": 1
+  },
+  "npu_tests_executed_during_packaging": false,
+  "new_environment_build_or_inference_executed": false,
+  "source_edits": "CRLF-to-LF normalization only; no production logic changes",
+  "credentials_scan": "No token/private-key matches. URL matches reviewed as upstream variable templates or test fixtures."
+}

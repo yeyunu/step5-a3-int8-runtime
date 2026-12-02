@@ -1,0 +1,36 @@
+{
+  "source_url": "https://opencompass.oss-cn-shanghai.aliyuncs.com/datasets/data/gpqa.zip",
+  "archive_sha256": "3ea7acd5c550280b428524b33ffe8f5998c9fcfda2250e0b97a12e9c9e78b40f",
+  "archive_bytes": 2347494,
+  "files": [
+    {
+      "path": "datasets/gpqa/gpqa_diamond.csv",
+      "sha256": "41d1213cd7a4998605a26c2798500652572007161b3a92817ba46b35befcd305",
+      "bytes": 1373492,
+      "rows": 198
+    },
+    {
+      "path": "datasets/gpqa/gpqa_experts.csv",
+      "sha256": "ed1c6864ddfe4c8aaf67b665d9901d36ec4fa8c09f08c5c4e5509865bc41a672",
+      "bytes": 26636,
+      "rows": 60
+    },
+    {
+      "path": "datasets/gpqa/gpqa_extended.csv",
+      "sha256": "0926ee24949d02ed6748eb75a2611546c34479e30ddc42efd01d6f1681aaa48a",
+      "bytes": 4091077,
+      "rows": 546
+    },
+    {
+      "path": "datasets/gpqa/gpqa_main.csv",
+      "sha256": "acdeeac8f622267f2cd727d7d474202ea08dec80f7d3c3593b3ef8644f19b8e3",
+      "bytes": 3214603,
+      "rows": 448
+    },
+    {
+      "path": "datasets/gpqa/license.txt",
+      "sha256": "c4591c2eba3382b05a60e8437b7f67cc428539acbd7081d3ffe3fa55a98132db",
+      "bytes": 241
+    }
+  ]
+}

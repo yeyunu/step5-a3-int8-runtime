@@ -1,0 +1,46 @@
+# Copy to deploy.conf on BOTH hosts, then replace the four REQUIRED fields.
+# IPs must belong to the selected interfaces and be reachable between hosts.
+HEAD_IP=REQUIRED_HEAD_IP
+WORKER_IP=REQUIRED_WORKER_IP
+HEAD_IFACE=REQUIRED_HEAD_IFACE
+WORKER_IFACE=REQUIRED_WORKER_IFACE
+
+# Absolute paths on each host; WORK_DIR can differ if both contain the bundle.
+WORK_DIR=/mnt/step5-a3-int8-runtime
+MODEL_DIR=/mnt/weights/Step-5-Preview-BF16
+IMAGE=REQUIRED_YOUR_LOCAL_IMAGE
+CONTAINER_PREFIX=step5-a3-migrate
+
+# Default: two hosts, each exposing 16 logical NPU devices (64 GiB per device).
+HEAD_DEVICES=0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15
+WORKER_DEVICES=0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15
+TP=16
+PP=2
+# To reproduce the last 24-device topology instead:
+# HEAD_DEVICES=0,1,2,3,4,5,6,7
+# WORKER_DEVICES=0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15
+# TP=8
+# PP=3
+
+RAY_PORT=17479
+RAY_NODE_PORT=17481
+RAY_OBJECT_PORT=17482
+RAY_AGENT_HTTP_PORT=17483
+RAY_AGENT_GRPC_PORT=17484
+RAY_RUNTIME_PORT=17485
+RAY_METRICS_PORT=17486
+RAY_MIN_WORKER_PORT=17500
+RAY_MAX_WORKER_PORT=17699
+RAY_DASHBOARD_PORT=18479
+COMM_PORT=18765
+API_PORT=8000
+# Start at 128K for functional validation. Set -1 for a subsequent auto-fit run.
+MAX_MODEL_LEN=131072
+MAX_NUM_SEQS=16
+MEMORY_UTILIZATION=0.90
+
+# Configure for your own image. Empty PYTHON_BIN_DIR uses the image PATH.
+PYTHON_BIN_DIR=
+PYTHON_LIB_DIR=
+CANN_ENV=/usr/local/Ascend/ascend-toolkit/set_env.sh
+ATB_ENV=/usr/local/Ascend/nnal/atb/set_env.sh

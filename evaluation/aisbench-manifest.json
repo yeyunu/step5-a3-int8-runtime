@@ -1,0 +1,18 @@
+{
+  "repository": "https://github.com/AISBench/benchmark",
+  "commit": "4aa5cc85db09c3b1d8dbf9177af33d0f42032fa4",
+  "archive_url": "https://codeload.github.com/AISBench/benchmark/zip/4aa5cc85db09c3b1d8dbf9177af33d0f42032fa4",
+  "archive_sha256": "04d97538280a27f3c8805fb01d496856eeaab1ec3f6ad542792b889e4ecda7d2",
+  "archive_bytes": 25465836,
+  "source_directory": "benchmark-4aa5cc85db09c3b1d8dbf9177af33d0f42032fa4",
+  "critical_files": {
+    "ais_bench/benchmark/configs/datasets/gpqa/gpqa_gen_0_shot_str.py": "f98c36c1c2f3f247b5230201aa6be908c0fa77343ca19d5c469d5c55c9428d7e",
+    "ais_bench/benchmark/datasets/gpqa.py": "aa4486e6528d2b1f4e6a20ec3c3b452098c2d0787f903c7f8df06521a13157a7",
+    "ais_bench/benchmark/utils/postprocess/model_postprocessors.py": "762fb4be3c82e5ed1f5513c7998f2d335a7752e2786c33569ab7eda2266c2f78",
+    "ais_bench/benchmark/utils/postprocess/text_postprocessors.py": "6d252c786e2798054ff3e562c12f1d614adf0918dbfd451f022f0800df31ada3",
+    "ais_bench/benchmark/models/output.py": "ecf7600edf599cae33f8024fac0d2d1b285050110b4a45d7f6c6ec0d03c4836d",
+    "ais_bench/benchmark/models/api_models/vllm_custom_api_chat.py": "093e1aae05b49647c3dc0fb6ecf6e41812914ac2293874979cc9deaabc60018c",
+    "ais_bench/benchmark/openicl/icl_inferencer/output_handler/gen_inferencer_output_handler.py": "6afa315bd2ce4bfd5bab25b400e027a2c22db92043ce01a3601a4c6f877734ae",
+    "ais_bench/benchmark/cli/main.py": "87feac91ee3097231c53e2a67d056702252f82b7b365d5906f742c1932f5ffb0"
+  }
+}

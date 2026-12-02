@@ -1,0 +1,5 @@
+*.md text eol=lf
+/deploy/** text eol=lf
+/evaluation/** text eol=lf
+/sources/** -text
+/provenance/** -text
